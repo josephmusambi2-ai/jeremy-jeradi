@@ -1,18 +1,10 @@
 {
   "settings": {
-    "adminPasswordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    "adminPasswordHash": "b1ab1e892617f210425f658cf1d361b5489028c8771b56d845fe1c62c1fbc8b0"
   },
   "testimonies": [],
   "devotionals": [],
-  "events": [
-    {
-      "id": "ms1sslgso18xk6",
-      "title": "Coming Soon",
-      "event_date": "2026-07-26",
-      "description": "Upcoming events will show here. Stay connected",
-      "created_at": "2026-07-26T12:52:25.132Z"
-    }
-  ],
+  "events": [],
   "gallery": [
     {
       "id": "ms1shxn0y56902",
